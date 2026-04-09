@@ -1,0 +1,32 @@
+<div class="container">
+  <h1>💖 Add New Item</h1>
+
+  <form [formGroup]="itemForm" (ngSubmit)="addItem()" class="card">
+    
+    <input 
+      formControlName="title" 
+      placeholder="Enter Title" 
+      class="input"
+    />
+
+    <textarea 
+      formControlName="description" 
+      placeholder="Enter Description"
+      class="input"
+    ></textarea>
+
+    <button type="submit" [disabled]="itemForm.invalid">
+      Add Item ✨
+    </button>
+
+  </form>
+
+  <h2>🌸 Items</h2>
+
+  <div class="items">
+  <div class="item-card" *ngFor="let item of items">
+    <h3>{{ item.title }}</h3>
+    <p>{{ item.description }}</p>
+  </div>
+</div>
+</div>

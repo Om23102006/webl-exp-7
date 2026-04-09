@@ -1,0 +1,102 @@
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: #ce0123; /* light pink background */
+}
+
+/* Container */
+.container {
+  text-align: center;
+  padding: 40px;
+}
+
+/* Headings */
+h1 {
+  color: #e7275e; /* strong red */
+  font-weight: 800;
+}
+
+h2 {
+  margin-top: 40px;
+  color: #d6003d;
+}
+
+/* Card */
+.card {
+  background: #fff5f7; /* pinkish white */
+  padding: 30px;
+  border-radius: 15px;
+  width: 360px;
+  margin: auto;
+  border: 3px solid #d6003d; /* RED BORDER */
+  box-shadow: 0 10px 30px rgba(240, 120, 154, 0.3);
+}
+
+/* Inputs */
+.input {
+  width: 100%;
+  padding: 12px;
+  margin: 12px 0;
+  border-radius: 10px;
+  border: 2px solid #ff4d6d; /* pink-red */
+  font-size: 14px;
+  background: #fff;
+}
+
+.input:focus {
+  outline: none;
+  border-color: #d6003d;
+  box-shadow: 0 0 8px rgba(214, 0, 61, 0.5);
+}
+
+/* Button */
+button {
+  background: linear-gradient(135deg, #ff4d6d, #d6003d); /* RED gradient */
+  color: white;
+  padding: 12px;
+  border: none;
+  border-radius: 10px;
+  width: 100%;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 5px 15px rgba(214, 0, 61, 0.4);
+}
+
+button:disabled {
+  background: #ffb3c1;
+  cursor: not-allowed;
+}
+
+/* Items layout */
+.items {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+/* Item cards */
+.item-card {
+  background: #fff;
+  padding: 15px;
+  width: 260px;
+  border-radius: 12px;
+  border-left: 6px solid #d6003d; /* RED highlight */
+  box-shadow: 0 8px 20px rgba(214, 0, 61, 0.2);
+  transition: 0.3s;
+}
+
+.item-card:hover {
+  transform: translateY(-5px);
+}
+
+/* Title inside card */
+.item-card h3 {
+  color: #d6003d;
+  margin-bottom: 5px;
+}
